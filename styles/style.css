@@ -1,0 +1,28 @@
+.about-cont{
+    display: flex;
+    justify-content: space-between;
+    border-radius: 2px;
+}
+
+.img{
+     border-radius: 1cm;
+    width: 300px;
+    padding: 30px; 
+    
+}
+.container{
+   border-radius: 20px;
+    margin: 20px;
+    background-color: beige;
+}
+.About{
+    width: 800px;
+    font-size: 25px;
+    padding-left: 20px;
+}
+.pic{
+  
+}
+
+
+
