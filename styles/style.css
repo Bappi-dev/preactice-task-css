@@ -6,8 +6,8 @@
 
 .img{
      border-radius: 1cm;
-    width: 300px;
-    padding: 30px; 
+    width: 400px;
+    padding: 20px; 
     
 }
 .container{
@@ -18,10 +18,13 @@
 .About{
     width: 800px;
     font-size: 25px;
-    padding-left: 20px;
+    padding-left: 50px;
 }
-.pic{
-  
+.image{
+  width: 250px;
+justify-content: space-between;
+  padding: 10px;
+  border-radius: 30px;
 }
 
 
